@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Permit to Pro: P2P shield. Vector stand-in drawn for the build; replace with the final artwork when it exists. -->
+  <rect width="512" height="512" rx="96" fill="#0B2A5B"/>
+  <path d="M256 62 432 118v132c0 104-70 172-176 204C150 422 80 354 80 250V118Z" fill="#0B2A5B" stroke="#FF6A13" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M256 100 398 145v105c0 82-54 138-142 166-88-28-142-84-142-166V145Z" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="6" stroke-linejoin="round"/>
+  <text x="256" y="292" text-anchor="middle" font-family="'Arial Black', 'Segoe UI Black', Arial, sans-serif" font-weight="900" font-size="132" letter-spacing="-4" fill="#ffffff">P<tspan fill="#FF6A13">2</tspan>P</text>
+  <path d="M256 330v22M256 368v22" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+</svg>
