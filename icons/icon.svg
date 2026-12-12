@@ -1,8 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <!-- Permit to Pro: P2P shield. Vector stand-in drawn for the build; replace with the final artwork when it exists. -->
-  <rect width="512" height="512" rx="96" fill="#0B2A5B"/>
-  <path d="M256 62 432 118v132c0 104-70 172-176 204C150 422 80 354 80 250V118Z" fill="#0B2A5B" stroke="#FF6A13" stroke-width="22" stroke-linejoin="round"/>
-  <path d="M256 100 398 145v105c0 82-54 138-142 166-88-28-142-84-142-166V145Z" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="6" stroke-linejoin="round"/>
-  <text x="256" y="292" text-anchor="middle" font-family="'Arial Black', 'Segoe UI Black', Arial, sans-serif" font-weight="900" font-size="132" letter-spacing="-4" fill="#ffffff">P<tspan fill="#FF6A13">2</tspan>P</text>
-  <path d="M256 330v22M256 368v22" stroke="#ffffff" stroke-width="10" stroke-linecap="round"/>
+  <!-- Shotgun Seat Coach: the view from the back seat. A big wheel, the two front seats below it. No words: the name lives in the app's banner. -->
+  <rect width="512" height="512" rx="96" fill="#000000"/>
+  <path d="M256 54a142 142 0 1 0 0.01 0Z" fill="none" stroke="#FFD400" stroke-width="34"/>
+  <path d="M114 196h284M256 196v142" stroke="#FFD400" stroke-width="30" stroke-linecap="round"/>
+  <path d="M256 156a40 40 0 1 0 0.01 0Z" fill="#FFD400" stroke="#000000" stroke-width="10"/>
+  <path d="M128 412v40M184 412v40M328 412v40M384 412v40" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <path d="M96 382c0-24 17-38 40-38h40c23 0 40 14 40 38v14c0 13-9 20-22 20h-76c-13 0-22-7-22-20Z" fill="#ffffff" stroke="#000000" stroke-width="10"/>
+  <path d="M296 382c0-24 17-38 40-38h40c23 0 40 14 40 38v14c0 13-9 20-22 20h-76c-13 0-22-7-22-20Z" fill="#ffffff" stroke="#000000" stroke-width="10"/>
+  <path d="M88 500v-26c0-18 14-30 32-30h80c18 0 32 12 32 30v26Z" fill="#ffffff"/>
+  <path d="M280 500v-26c0-18 14-30 32-30h80c18 0 32 12 32 30v26Z" fill="#ffffff"/>
 </svg>
